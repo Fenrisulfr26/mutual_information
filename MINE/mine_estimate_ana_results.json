@@ -1,0 +1,15 @@
+{
+  "image_file": "F:\\OneDrive\\foam_imaging_project\\my_analytical_model\\ana_sims_results\\ana_sims_results260415_200409_TH0.00\\ana_imgs_5x5cm_50x50.npy",
+  "measurement_file": "F:\\OneDrive\\foam_imaging_project\\my_analytical_model\\ana_sims_results\\ana_sims_results260415_200409_TH0.00\\ana_sim_results.npy",
+  "num_samples": 5000,
+  "train_samples": 4000,
+  "val_samples": 1000,
+  "estimated_mi_nats": 3.890169823169708,
+  "estimated_mi_bits": 5.612328712102834,
+  "best_val_mi_nats": 4.946010053157806,
+  "epochs": 100,
+  "device": "cuda",
+  "preprocess_info": {
+    "offset": 1.0001129307966585e-06
+  }
+}

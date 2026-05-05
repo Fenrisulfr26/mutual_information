@@ -1,0 +1,2612 @@
+[
+  {
+    "grid_spacing_mm": 5.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_114753_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001111838537903e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.4571778774261475,
+        "full_dataset_mi_lb_nats": 4.481899380683899,
+        "full_dataset_mi_lb_bits": 6.466014010275978,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.6039810180664062,
+            "val_mi_lb_nats": 0.7793406248092651
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 1.3713058810080252,
+            "val_mi_lb_nats": 1.6662201881408691
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 2.213375222298407,
+            "val_mi_lb_nats": 2.6098244190216064
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.0814003944396973,
+            "val_mi_lb_nats": 3.3193912506103516
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 3.5028443490305254,
+            "val_mi_lb_nats": 3.599191963672638
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 3.6895272654871785,
+            "val_mi_lb_nats": 3.903875708580017
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 3.8622497435539,
+            "val_mi_lb_nats": 4.0785521268844604
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 3.9561857869548183,
+            "val_mi_lb_nats": 4.147481799125671
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.016687200915429,
+            "val_mi_lb_nats": 4.237793684005737
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.080623042198919,
+            "val_mi_lb_nats": 4.304592967033386
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.149652604133852,
+            "val_mi_lb_nats": 4.40188205242157
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.193020928290583,
+            "val_mi_lb_nats": 4.4571778774261475
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.481899380683899,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.466014010275978
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_114753_TH0.00\\grid_spacing_05mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_114753_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 7.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_114919_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.000108113844266e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.526852250099182,
+        "full_dataset_mi_lb_nats": 4.557931256294251,
+        "full_dataset_mi_lb_bits": 6.575704820168519,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.631466111829204,
+            "val_mi_lb_nats": 0.8037513494491577
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 1.509975533331594,
+            "val_mi_lb_nats": 1.9154159426689148
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 2.563413658449727,
+            "val_mi_lb_nats": 2.911936581134796
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.45968880191926,
+            "val_mi_lb_nats": 3.7361100912094116
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 3.833679045400312,
+            "val_mi_lb_nats": 4.024586737155914
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 3.985314722984068,
+            "val_mi_lb_nats": 4.253218412399292
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.094610752597932,
+            "val_mi_lb_nats": 4.343324184417725
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.17565393447876,
+            "val_mi_lb_nats": 4.410502791404724
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.205960965925647,
+            "val_mi_lb_nats": 4.449185609817505
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.236637469260923,
+            "val_mi_lb_nats": 4.4760260581970215
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.264388192084528,
+            "val_mi_lb_nats": 4.508447885513306
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.2804740321251655,
+            "val_mi_lb_nats": 4.526852250099182
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.557931256294251,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.575704820168519
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_114919_TH0.00\\grid_spacing_07mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_114919_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 9.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115052_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.571128606796265,
+        "full_dataset_mi_lb_nats": 4.595850086212158,
+        "full_dataset_mi_lb_bits": 6.630410128047395,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.6612760866841962,
+            "val_mi_lb_nats": 0.8029582500457764
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 1.6571139443305232,
+            "val_mi_lb_nats": 2.1732257604599
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 2.8502558815863823,
+            "val_mi_lb_nats": 3.1285292506217957
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.6579704592304845,
+            "val_mi_lb_nats": 3.919502377510071
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 3.9645413352597143,
+            "val_mi_lb_nats": 4.193602204322815
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.093330937047159,
+            "val_mi_lb_nats": 4.323094844818115
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.157626121274887,
+            "val_mi_lb_nats": 4.368650197982788
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.214042678956063,
+            "val_mi_lb_nats": 4.455577373504639
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.237037551018499,
+            "val_mi_lb_nats": 4.490426182746887
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.2608101906314975,
+            "val_mi_lb_nats": 4.504830718040466
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.281903420725176,
+            "val_mi_lb_nats": 4.531999468803406
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.299773185483871,
+            "val_mi_lb_nats": 4.571128606796265
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.595850086212158,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.630410128047395
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115052_TH0.00\\grid_spacing_09mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115052_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 11.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115220_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.595756769180298,
+        "full_dataset_mi_lb_nats": 4.616131067276001,
+        "full_dataset_mi_lb_bits": 6.659669398852564,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.6935357739848476,
+            "val_mi_lb_nats": 0.7943328619003296
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 1.80332104621395,
+            "val_mi_lb_nats": 2.358113408088684
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.0116774651312057,
+            "val_mi_lb_nats": 3.319052219390869
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.7499995385446856,
+            "val_mi_lb_nats": 4.0420907735824585
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.027015032306794,
+            "val_mi_lb_nats": 4.241861939430237
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.127148028342955,
+            "val_mi_lb_nats": 4.360110640525818
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.181158511869369,
+            "val_mi_lb_nats": 4.435146808624268
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.2300879570745655,
+            "val_mi_lb_nats": 4.481273531913757
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.250216776324857,
+            "val_mi_lb_nats": 4.513835072517395
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.273219400836576,
+            "val_mi_lb_nats": 4.51762056350708
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.290771653575282,
+            "val_mi_lb_nats": 4.555825114250183
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.308602040813815,
+            "val_mi_lb_nats": 4.595756769180298
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.616131067276001,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.659669398852564
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115220_TH0.00\\grid_spacing_11mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115220_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 13.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115344_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.6112812757492065,
+        "full_dataset_mi_lb_nats": 4.625955510139465,
+        "full_dataset_mi_lb_bits": 6.673843073851182,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.725471273545296,
+            "val_mi_lb_nats": 0.7846516370773315
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 1.9283814430236816,
+            "val_mi_lb_nats": 2.4866777658462524
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.1212126593435965,
+            "val_mi_lb_nats": 3.476731240749359
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.7983983639747865,
+            "val_mi_lb_nats": 4.089726209640503
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.052614873455417,
+            "val_mi_lb_nats": 4.279664039611816
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.145328552492203,
+            "val_mi_lb_nats": 4.393815636634827
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.196014558115313,
+            "val_mi_lb_nats": 4.4627708196640015
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.2413805992372575,
+            "val_mi_lb_nats": 4.507334232330322
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.257090537778793,
+            "val_mi_lb_nats": 4.522069215774536
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.2797404719937235,
+            "val_mi_lb_nats": 4.545739054679871
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.298901896322927,
+            "val_mi_lb_nats": 4.573954343795776
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.3138682919163855,
+            "val_mi_lb_nats": 4.6112812757492065
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.625955510139465,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.673843073851182
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115344_TH0.00\\grid_spacing_13mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115344_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 15.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115506_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.623031497001648,
+        "full_dataset_mi_lb_nats": 4.636349725723266,
+        "full_dataset_mi_lb_bits": 6.688838757127862,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.7556604185412007,
+            "val_mi_lb_nats": 0.7755202054977417
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.0277469158172607,
+            "val_mi_lb_nats": 2.591839551925659
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.198025964921521,
+            "val_mi_lb_nats": 3.555147171020508
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.825470378321986,
+            "val_mi_lb_nats": 4.1157296895980835
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.067575031711209,
+            "val_mi_lb_nats": 4.303823232650757
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.1571757562698854,
+            "val_mi_lb_nats": 4.41066038608551
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.204927752094884,
+            "val_mi_lb_nats": 4.479818105697632
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.25019314981276,
+            "val_mi_lb_nats": 4.523057341575623
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.263990156112179,
+            "val_mi_lb_nats": 4.531780958175659
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.2868790318889,
+            "val_mi_lb_nats": 4.566224813461304
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.307312288591938,
+            "val_mi_lb_nats": 4.590221881866455
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.321445649670016,
+            "val_mi_lb_nats": 4.623031497001648
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.636349725723266,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.688838757127862
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115506_TH0.00\\grid_spacing_15mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115506_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 17.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115628_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.636309027671814,
+        "full_dataset_mi_lb_nats": 4.6510165452957155,
+        "full_dataset_mi_lb_bits": 6.709998504990648,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.7832574229086599,
+            "val_mi_lb_nats": 0.7565659284591675
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.103914145500429,
+            "val_mi_lb_nats": 2.6809810400009155
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.2516126171235116,
+            "val_mi_lb_nats": 3.5921590328216553
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8430298451454408,
+            "val_mi_lb_nats": 4.1306538581848145
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.076766906246062,
+            "val_mi_lb_nats": 4.319074749946594
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.165308567785448,
+            "val_mi_lb_nats": 4.423953175544739
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.211410891625189,
+            "val_mi_lb_nats": 4.495172500610352
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.255992320276076,
+            "val_mi_lb_nats": 4.5339672565460205
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.268516617436563,
+            "val_mi_lb_nats": 4.534383177757263
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.292140714583859,
+            "val_mi_lb_nats": 4.582137942314148
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.314633615555302,
+            "val_mi_lb_nats": 4.601253390312195
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.329059170138452,
+            "val_mi_lb_nats": 4.636309027671814
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.6510165452957155,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.709998504990648
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115628_TH0.00\\grid_spacing_17mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115628_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 19.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115751_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.670485258102417,
+        "full_dataset_mi_lb_nats": 4.688211846351623,
+        "full_dataset_mi_lb_bits": 6.763659981368378,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8063504926619991,
+            "val_mi_lb_nats": 0.7411383390426636
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.159156107133435,
+            "val_mi_lb_nats": 2.7385146021842957
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.2855009186652397,
+            "val_mi_lb_nats": 3.6149349212646484
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8551085149088213,
+            "val_mi_lb_nats": 4.144185543060303
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.082408405119373,
+            "val_mi_lb_nats": 4.331108570098877
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.170948813038487,
+            "val_mi_lb_nats": 4.432313323020935
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.216261048470774,
+            "val_mi_lb_nats": 4.500345826148987
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.26007935308641,
+            "val_mi_lb_nats": 4.541728615760803
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.274113393598987,
+            "val_mi_lb_nats": 4.543264150619507
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.300042783060381,
+            "val_mi_lb_nats": 4.597697973251343
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.327454059354721,
+            "val_mi_lb_nats": 4.622493863105774
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.35105089987478,
+            "val_mi_lb_nats": 4.670485258102417
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.688211846351623,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.763659981368378
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115751_TH0.00\\grid_spacing_19mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115751_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 21.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115913_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.714896202087402,
+        "full_dataset_mi_lb_nats": 4.7352090120315555,
+        "full_dataset_mi_lb_bits": 6.831462559230653,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8254835067256805,
+            "val_mi_lb_nats": 0.7318874597549438
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.1992929366327103,
+            "val_mi_lb_nats": 2.7767271399497986
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3085548108623875,
+            "val_mi_lb_nats": 3.633260488510132
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8647795261875277,
+            "val_mi_lb_nats": 4.1584495306015015
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.086195130502024,
+            "val_mi_lb_nats": 4.334767699241638
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.173123205861738,
+            "val_mi_lb_nats": 4.434405207633972
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.21957028296686,
+            "val_mi_lb_nats": 4.502821445465088
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.2623321317857314,
+            "val_mi_lb_nats": 4.5453983545303345
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.278956967015421,
+            "val_mi_lb_nats": 4.55292284488678
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.310476010845553,
+            "val_mi_lb_nats": 4.617142081260681
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.347260828941099,
+            "val_mi_lb_nats": 4.655481576919556
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.37982242338119,
+            "val_mi_lb_nats": 4.714896202087402
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.7352090120315555,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.831462559230653
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115913_TH0.00\\grid_spacing_21mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_115913_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 23.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120037_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.739950180053711,
+        "full_dataset_mi_lb_nats": 4.761423563957214,
+        "full_dataset_mi_lb_bits": 6.869282163292927,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8404541169443438,
+            "val_mi_lb_nats": 0.7226718664169312
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.2276881587120796,
+            "val_mi_lb_nats": 2.7997605204582214
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.326256275177002,
+            "val_mi_lb_nats": 3.6461119651794434
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8712666265426146,
+            "val_mi_lb_nats": 4.169409155845642
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.088045504785353,
+            "val_mi_lb_nats": 4.334275841712952
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.173351272459953,
+            "val_mi_lb_nats": 4.43478798866272
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.22141856531943,
+            "val_mi_lb_nats": 4.5034695863723755
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.263806050823581,
+            "val_mi_lb_nats": 4.548380136489868
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.2840458808406705,
+            "val_mi_lb_nats": 4.563865065574646
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.3217985091670865,
+            "val_mi_lb_nats": 4.635484457015991
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.365137607820572,
+            "val_mi_lb_nats": 4.681406140327454
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.39865203057566,
+            "val_mi_lb_nats": 4.739950180053711
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.761423563957214,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.869282163292927
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120037_TH0.00\\grid_spacing_23mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120037_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 25.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120200_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.747637510299683,
+        "full_dataset_mi_lb_nats": 4.7694092988967896,
+        "full_dataset_mi_lb_bits": 6.880803143488106,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8524689366740565,
+            "val_mi_lb_nats": 0.7089569568634033
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.248707486737159,
+            "val_mi_lb_nats": 2.816908597946167
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3397583884577595,
+            "val_mi_lb_nats": 3.656626582145691
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8742115113043014,
+            "val_mi_lb_nats": 4.174442172050476
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.087880088436988,
+            "val_mi_lb_nats": 4.332716107368469
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.172514377101775,
+            "val_mi_lb_nats": 4.4343341588974
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.222023317890782,
+            "val_mi_lb_nats": 4.503920674324036
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.264395067768712,
+            "val_mi_lb_nats": 4.54934287071228
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.2876448323649745,
+            "val_mi_lb_nats": 4.571464657783508
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.328641537697084,
+            "val_mi_lb_nats": 4.644948124885559
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.373397611802624,
+            "val_mi_lb_nats": 4.692561030387878
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.405134939378308,
+            "val_mi_lb_nats": 4.747637510299683
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.7694092988967896,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.880803143488106
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120200_TH0.00\\grid_spacing_25mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120200_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 27.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120323_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.750343084335327,
+        "full_dataset_mi_lb_nats": 4.772036838531494,
+        "full_dataset_mi_lb_bits": 6.884593881888834,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8620781437043221,
+            "val_mi_lb_nats": 0.6996006965637207
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.264656905205019,
+            "val_mi_lb_nats": 2.8286381363868713
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.350968091718612,
+            "val_mi_lb_nats": 3.661800265312195
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8763191238526375,
+            "val_mi_lb_nats": 4.179787755012512
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.086942472765522,
+            "val_mi_lb_nats": 4.33082377910614
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.171497637225736,
+            "val_mi_lb_nats": 4.433676362037659
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.22231997213056,
+            "val_mi_lb_nats": 4.504666686058044
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.265236270043157,
+            "val_mi_lb_nats": 4.551292777061462
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.29103894387522,
+            "val_mi_lb_nats": 4.577328324317932
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.334201382052514,
+            "val_mi_lb_nats": 4.65158224105835
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.378841415528329,
+            "val_mi_lb_nats": 4.69923722743988
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.408789542413527,
+            "val_mi_lb_nats": 4.750343084335327
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.772036838531494,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.884593881888834
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120323_TH0.00\\grid_spacing_27mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120323_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 29.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120446_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.749303698539734,
+        "full_dataset_mi_lb_nats": 4.77093985080719,
+        "full_dataset_mi_lb_bits": 6.883011263139065,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8699917716364707,
+            "val_mi_lb_nats": 0.6865836381912231
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.2788018641933316,
+            "val_mi_lb_nats": 2.842360556125641
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3610592888247584,
+            "val_mi_lb_nats": 3.6698275208473206
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8777669552833802,
+            "val_mi_lb_nats": 4.1815102100372314
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.0856533358173985,
+            "val_mi_lb_nats": 4.329728960990906
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.170325371526903,
+            "val_mi_lb_nats": 4.432491421699524
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.222227158084992,
+            "val_mi_lb_nats": 4.504941344261169
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.265714199312272,
+            "val_mi_lb_nats": 4.551725387573242
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.2932797555000555,
+            "val_mi_lb_nats": 4.581111788749695
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.3374095732165925,
+            "val_mi_lb_nats": 4.653898596763611
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.380893445784046,
+            "val_mi_lb_nats": 4.700988531112671
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.409443962958552,
+            "val_mi_lb_nats": 4.749303698539734
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.77093985080719,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.883011263139065
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120446_TH0.00\\grid_spacing_29mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_120446_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 31.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_135911_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.748016595840454,
+        "full_dataset_mi_lb_nats": 4.769979071617127,
+        "full_dataset_mi_lb_bits": 6.881625151766171,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8766479261459843,
+            "val_mi_lb_nats": 0.6754928827285767
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.2917354029993855,
+            "val_mi_lb_nats": 2.8511024713516235
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.369277354209654,
+            "val_mi_lb_nats": 3.677153766155243
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8776763716051654,
+            "val_mi_lb_nats": 4.183018088340759
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.083799992838213,
+            "val_mi_lb_nats": 4.327005863189697
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.169195913499402,
+            "val_mi_lb_nats": 4.431558132171631
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.2223664868262505,
+            "val_mi_lb_nats": 4.50583803653717
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.267079399478051,
+            "val_mi_lb_nats": 4.5533366203308105
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.296644241579117,
+            "val_mi_lb_nats": 4.586885929107666
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.341659730480563,
+            "val_mi_lb_nats": 4.656536221504211
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.383612278969057,
+            "val_mi_lb_nats": 4.703456163406372
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.410488236335016,
+            "val_mi_lb_nats": 4.748016595840454
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.769979071617127,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.881625151766171
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_135911_TH0.00\\grid_spacing_31mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_135911_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 33.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140017_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.745814085006714,
+        "full_dataset_mi_lb_nats": 4.768165802955627,
+        "full_dataset_mi_lb_bits": 6.879009158060426,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8822791268748622,
+            "val_mi_lb_nats": 0.6670218706130981
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3031002244641705,
+            "val_mi_lb_nats": 2.8605820536613464
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3762047367711223,
+            "val_mi_lb_nats": 3.6817933917045593
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.877373218536377,
+            "val_mi_lb_nats": 4.183326721191406
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.082007223559964,
+            "val_mi_lb_nats": 4.324740648269653
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.167979748018326,
+            "val_mi_lb_nats": 4.430603861808777
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.222152725342782,
+            "val_mi_lb_nats": 4.506329536437988
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.267783903306531,
+            "val_mi_lb_nats": 4.5535948276519775
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.2984391950791885,
+            "val_mi_lb_nats": 4.589364767074585
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.343565648601901,
+            "val_mi_lb_nats": 4.65813946723938
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.384510686320644,
+            "val_mi_lb_nats": 4.7038116455078125
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.410284534577401,
+            "val_mi_lb_nats": 4.745814085006714
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.768165802955627,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.879009158060426
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140017_TH0.00\\grid_spacing_33mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140017_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 35.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140123_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.743447661399841,
+        "full_dataset_mi_lb_nats": 4.765889501571655,
+        "full_dataset_mi_lb_bits": 6.8757251493422,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8868827204550466,
+            "val_mi_lb_nats": 0.6578222513198853
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.312381536729874,
+            "val_mi_lb_nats": 2.8663081526756287
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3806988731507333,
+            "val_mi_lb_nats": 3.6833402514457703
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8758872093692904,
+            "val_mi_lb_nats": 4.182244181632996
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.079842475152785,
+            "val_mi_lb_nats": 4.323464512825012
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.166490062590568,
+            "val_mi_lb_nats": 4.429480075836182
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.2216239129343345,
+            "val_mi_lb_nats": 4.506216049194336
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.268003832909368,
+            "val_mi_lb_nats": 4.5533857345581055
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.299417972564697,
+            "val_mi_lb_nats": 4.5910139083862305
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.344572051878898,
+            "val_mi_lb_nats": 4.658537864685059
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.384984354819021,
+            "val_mi_lb_nats": 4.703722834587097
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.4102610926474295,
+            "val_mi_lb_nats": 4.743447661399841
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.765889501571655,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.8757251493422
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140123_TH0.00\\grid_spacing_35mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140123_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 37.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140228_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.741593241691589,
+        "full_dataset_mi_lb_nats": 4.7640601873397825,
+        "full_dataset_mi_lb_bits": 6.873086006771651,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8910259815954393,
+            "val_mi_lb_nats": 0.6577446460723877
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3210667025658394,
+            "val_mi_lb_nats": 2.8707810640335083
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3840877855977705,
+            "val_mi_lb_nats": 3.6845536828041077
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8742167180584324,
+            "val_mi_lb_nats": 4.180795431137085
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.077822085349791,
+            "val_mi_lb_nats": 4.320114612579346
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.165048753061602,
+            "val_mi_lb_nats": 4.428345680236816
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.220827594880135,
+            "val_mi_lb_nats": 4.506057620048523
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.267695027012979,
+            "val_mi_lb_nats": 4.552217721939087
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.299493343599381,
+            "val_mi_lb_nats": 4.590999007225037
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.344631025868077,
+            "val_mi_lb_nats": 4.658321976661682
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.3848178771234325,
+            "val_mi_lb_nats": 4.702670216560364
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.4099656074277815,
+            "val_mi_lb_nats": 4.741593241691589
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.7640601873397825,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.873086006771651
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140228_TH0.00\\grid_spacing_37mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140228_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 39.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140334_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.741902589797974,
+        "full_dataset_mi_lb_nats": 4.764282584190369,
+        "full_dataset_mi_lb_bits": 6.8734068576051,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8945462549886396,
+            "val_mi_lb_nats": 0.6550413370132446
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.328205500879595,
+            "val_mi_lb_nats": 2.8762691020965576
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.386211810573455,
+            "val_mi_lb_nats": 3.684494137763977
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.872422356759348,
+            "val_mi_lb_nats": 4.1790958642959595
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.075982439902521,
+            "val_mi_lb_nats": 4.318500399589539
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.16372868322557,
+            "val_mi_lb_nats": 4.427348017692566
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.2200797450157905,
+            "val_mi_lb_nats": 4.505298972129822
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.267305620255009,
+            "val_mi_lb_nats": 4.550852060317993
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.299418818566107,
+            "val_mi_lb_nats": 4.59187126159668
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.3444629176970455,
+            "val_mi_lb_nats": 4.658507704734802
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.384564584301364,
+            "val_mi_lb_nats": 4.702597141265869
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.409692733518539,
+            "val_mi_lb_nats": 4.741902589797974
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.764282584190369,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.8734068576051
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140334_TH0.00\\grid_spacing_39mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140334_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 40.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140440_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.741987109184265,
+        "full_dataset_mi_lb_nats": 4.76439938545227,
+        "full_dataset_mi_lb_bits": 6.873575366206415,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8960305721529068,
+            "val_mi_lb_nats": 0.6475224494934082
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.331261804026942,
+            "val_mi_lb_nats": 2.874764382839203
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3868698843063845,
+            "val_mi_lb_nats": 3.6845491528511047
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.871422013928813,
+            "val_mi_lb_nats": 4.178564071655273
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.075051153859785,
+            "val_mi_lb_nats": 4.316797375679016
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.163050528495543,
+            "val_mi_lb_nats": 4.4270594120025635
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.219671695463119,
+            "val_mi_lb_nats": 4.505167007446289
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.267049912483461,
+            "val_mi_lb_nats": 4.550322532653809
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.299318129016507,
+            "val_mi_lb_nats": 4.592032194137573
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.344323788919756,
+            "val_mi_lb_nats": 4.658342957496643
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.384409535315729,
+            "val_mi_lb_nats": 4.702550888061523
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.409592213169221,
+            "val_mi_lb_nats": 4.741987109184265
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.76439938545227,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.873575366206415
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140440_TH0.00\\grid_spacing_40mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_140440_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 41.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150542_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.742315292358398,
+        "full_dataset_mi_lb_nats": 4.764679908752441,
+        "full_dataset_mi_lb_bits": 6.873980075780426,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8974782420742896,
+            "val_mi_lb_nats": 0.646964430809021
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.334357261657715,
+            "val_mi_lb_nats": 2.875953435897827
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.38739788147711,
+            "val_mi_lb_nats": 3.684847831726074
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8702438954384095,
+            "val_mi_lb_nats": 4.177452325820923
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.0741256975358535,
+            "val_mi_lb_nats": 4.317037463188171
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.162437346673781,
+            "val_mi_lb_nats": 4.4267332553863525
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.219331541369038,
+            "val_mi_lb_nats": 4.50499427318573
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.26689015665362,
+            "val_mi_lb_nats": 4.55004096031189
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.299327404268326,
+            "val_mi_lb_nats": 4.5924683809280396
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.344333879409298,
+            "val_mi_lb_nats": 4.6583415269851685
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.384440468203637,
+            "val_mi_lb_nats": 4.703296542167664
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.4096193928872385,
+            "val_mi_lb_nats": 4.742315292358398
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.764679908752441,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.873980075780426
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150542_TH0.00\\grid_spacing_41mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150542_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 43.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150644_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.742886424064636,
+        "full_dataset_mi_lb_nats": 4.765236282348633,
+        "full_dataset_mi_lb_bits": 6.8747827532085335,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.8998816244063839,
+            "val_mi_lb_nats": 0.645541787147522
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3398353899678876,
+            "val_mi_lb_nats": 2.8778584003448486
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3881942610586844,
+            "val_mi_lb_nats": 3.6831010580062866
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8680312018240652,
+            "val_mi_lb_nats": 4.175354480743408
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.072419197328629,
+            "val_mi_lb_nats": 4.315160155296326
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.1613221629973385,
+            "val_mi_lb_nats": 4.426527738571167
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.218731987860895,
+            "val_mi_lb_nats": 4.505061745643616
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.266434084984564,
+            "val_mi_lb_nats": 4.5491122007369995
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.299119164866786,
+            "val_mi_lb_nats": 4.592863917350769
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.344040255392751,
+            "val_mi_lb_nats": 4.658862471580505
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.384347561867006,
+            "val_mi_lb_nats": 4.703753709793091
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.4097198055636495,
+            "val_mi_lb_nats": 4.742886424064636
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.765236282348633,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.8747827532085335
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150644_TH0.00\\grid_spacing_43mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150644_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 45.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150747_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.743353009223938,
+        "full_dataset_mi_lb_nats": 4.76556510925293,
+        "full_dataset_mi_lb_bits": 6.875257150152673,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9022304396475515,
+            "val_mi_lb_nats": 0.6420189142227173
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3449398163826234,
+            "val_mi_lb_nats": 2.877632260322571
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.388739985804404,
+            "val_mi_lb_nats": 3.683244287967682
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8662121680475052,
+            "val_mi_lb_nats": 4.173449993133545
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.070973942356725,
+            "val_mi_lb_nats": 4.313030004501343
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.1602676760765815,
+            "val_mi_lb_nats": 4.426306843757629
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.218013178917669,
+            "val_mi_lb_nats": 4.504613280296326
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.2657881859810125,
+            "val_mi_lb_nats": 4.548047661781311
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.298633760021579,
+            "val_mi_lb_nats": 4.592553496360779
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.3434112764173936,
+            "val_mi_lb_nats": 4.659502387046814
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.383938035657329,
+            "val_mi_lb_nats": 4.703894734382629
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.409420936338363,
+            "val_mi_lb_nats": 4.743353009223938
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.76556510925293,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.875257150152673
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150747_TH0.00\\grid_spacing_45mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150747_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 47.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150849_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.743694067001343,
+        "full_dataset_mi_lb_nats": 4.765774559974671,
+        "full_dataset_mi_lb_bits": 6.875559323670239,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9043928500144712,
+            "val_mi_lb_nats": 0.6398957967758179
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3499684795256583,
+            "val_mi_lb_nats": 2.878025770187378
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3894385599320933,
+            "val_mi_lb_nats": 3.683998703956604
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8648768394224104,
+            "val_mi_lb_nats": 4.171783685684204
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.069880300952542,
+            "val_mi_lb_nats": 4.312243700027466
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.159401016850626,
+            "val_mi_lb_nats": 4.426195502281189
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.217458432720553,
+            "val_mi_lb_nats": 4.50451135635376
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.265283846086072,
+            "val_mi_lb_nats": 4.546849846839905
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.298228956037952,
+            "val_mi_lb_nats": 4.5925116539001465
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.342863159794962,
+            "val_mi_lb_nats": 4.65946888923645
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.3835503362840225,
+            "val_mi_lb_nats": 4.703892946243286
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.409044204219695,
+            "val_mi_lb_nats": 4.743694067001343
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.765774559974671,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.875559323670239
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150849_TH0.00\\grid_spacing_47mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150849_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 49.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150952_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.743888735771179,
+        "full_dataset_mi_lb_nats": 4.765715026855469,
+        "full_dataset_mi_lb_bits": 6.875473435534398,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.906286354987852,
+            "val_mi_lb_nats": 0.6371631622314453
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.354390428912255,
+            "val_mi_lb_nats": 2.8782442808151245
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3896720947757846,
+            "val_mi_lb_nats": 3.6833001375198364
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8634580719855522,
+            "val_mi_lb_nats": 4.170271873474121
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.068734630461662,
+            "val_mi_lb_nats": 4.3123544454574585
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.158453003052743,
+            "val_mi_lb_nats": 4.425710678100586
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.216777278530982,
+            "val_mi_lb_nats": 4.503963112831116
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.264400682141704,
+            "val_mi_lb_nats": 4.545700192451477
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.297259761441138,
+            "val_mi_lb_nats": 4.592076778411865
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.3417510986328125,
+            "val_mi_lb_nats": 4.6595011949539185
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.3827103030297065,
+            "val_mi_lb_nats": 4.7038733959198
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.408417640193816,
+            "val_mi_lb_nats": 4.743888735771179
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.765715026855469,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.875473435534398
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150952_TH0.00\\grid_spacing_49mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_150952_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 51.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151054_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.744498014450073,
+        "full_dataset_mi_lb_nats": 4.766124653816223,
+        "full_dataset_mi_lb_bits": 6.876064402319293,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9080312636590773,
+            "val_mi_lb_nats": 0.6343591213226318
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3587486743927,
+            "val_mi_lb_nats": 2.878332197666168
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3903062035960536,
+            "val_mi_lb_nats": 3.6849223971366882
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.862613747196813,
+            "val_mi_lb_nats": 4.170046806335449
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.067860895587552,
+            "val_mi_lb_nats": 4.310485124588013
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.157583175166961,
+            "val_mi_lb_nats": 4.425151109695435
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.21611221375004,
+            "val_mi_lb_nats": 4.5030646324157715
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.26350010595014,
+            "val_mi_lb_nats": 4.544353485107422
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.296296565763412,
+            "val_mi_lb_nats": 4.590961337089539
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.340680106993644,
+            "val_mi_lb_nats": 4.658365964889526
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.381865685985934,
+            "val_mi_lb_nats": 4.703489899635315
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.407825869898642,
+            "val_mi_lb_nats": 4.744498014450073
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.766124653816223,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.876064402319293
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151054_TH0.00\\grid_spacing_51mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151054_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 53.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151156_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.7435513734817505,
+        "full_dataset_mi_lb_nats": 4.7646746158599855,
+        "full_dataset_mi_lb_bits": 6.8739724397507285,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9096246611687445,
+            "val_mi_lb_nats": 0.6382930278778076
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3628286007911927,
+            "val_mi_lb_nats": 2.8774334192276
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3905862146808254,
+            "val_mi_lb_nats": 3.684679388999939
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8616855221409954,
+            "val_mi_lb_nats": 4.169681906700134
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.066923633698495,
+            "val_mi_lb_nats": 4.310749530792236
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.156703856683547,
+            "val_mi_lb_nats": 4.424415230751038
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.215420246124268,
+            "val_mi_lb_nats": 4.502676725387573
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.2624286067101265,
+            "val_mi_lb_nats": 4.542420983314514
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.295037254210441,
+            "val_mi_lb_nats": 4.589580535888672
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.339330550163023,
+            "val_mi_lb_nats": 4.657438278198242
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.380818597732052,
+            "val_mi_lb_nats": 4.703244686126709
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.407093401878111,
+            "val_mi_lb_nats": 4.7435513734817505
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.7646746158599855,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.8739724397507285
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151156_TH0.00\\grid_spacing_53mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151156_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 55.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151259_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.743845701217651,
+        "full_dataset_mi_lb_nats": 4.764783024787903,
+        "full_dataset_mi_lb_bits": 6.874128840773422,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9108927634454542,
+            "val_mi_lb_nats": 0.6346303224563599
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3659261272799585,
+            "val_mi_lb_nats": 2.8776875138282776
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3904179450004333,
+            "val_mi_lb_nats": 3.6859717965126038
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8608355599064983,
+            "val_mi_lb_nats": 4.168747663497925
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.06600191516261,
+            "val_mi_lb_nats": 4.308332681655884
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.155840427644791,
+            "val_mi_lb_nats": 4.423473358154297
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.2147016679087,
+            "val_mi_lb_nats": 4.5013943910598755
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.261204519579487,
+            "val_mi_lb_nats": 4.540862083435059
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.293542523537913,
+            "val_mi_lb_nats": 4.587599992752075
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.337728408075148,
+            "val_mi_lb_nats": 4.655694246292114
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.379535890394641,
+            "val_mi_lb_nats": 4.702198624610901
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.406167891717726,
+            "val_mi_lb_nats": 4.743845701217651
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.764783024787903,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.874128840773422
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151259_TH0.00\\grid_spacing_55mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151259_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 57.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151403_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.7428648471832275,
+        "full_dataset_mi_lb_nats": 4.7634765625,
+        "full_dataset_mi_lb_bits": 6.872244014109556,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9121384313029628,
+            "val_mi_lb_nats": 0.6361607313156128
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.368835218491093,
+            "val_mi_lb_nats": 2.876700520515442
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3902221572014595,
+            "val_mi_lb_nats": 3.685940146446228
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.86015744363108,
+            "val_mi_lb_nats": 4.16844630241394
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.065211588336576,
+            "val_mi_lb_nats": 4.308429598808289
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.15507834957492,
+            "val_mi_lb_nats": 4.422544479370117
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.214054338393673,
+            "val_mi_lb_nats": 4.500295519828796
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.260040929240565,
+            "val_mi_lb_nats": 4.539005994796753
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.292099398951376,
+            "val_mi_lb_nats": 4.585866093635559
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.336113391384002,
+            "val_mi_lb_nats": 4.654770851135254
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.378229002798757,
+            "val_mi_lb_nats": 4.7007763385772705
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.405225646111273,
+            "val_mi_lb_nats": 4.7428648471832275
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.7634765625,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.872244014109556
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151403_TH0.00\\grid_spacing_57mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151403_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 59.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151459_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.743120789527893,
+        "full_dataset_mi_lb_nats": 4.763594341278076,
+        "full_dataset_mi_lb_bits": 6.872413932968609,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9132029779495732,
+            "val_mi_lb_nats": 0.6362146139144897
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3717837026042323,
+            "val_mi_lb_nats": 2.8759133219718933
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.3904389796718473,
+            "val_mi_lb_nats": 3.687805652618408
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.859772720644551,
+            "val_mi_lb_nats": 4.168773770332336
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.064576725805959,
+            "val_mi_lb_nats": 4.309450030326843
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.154425328777682,
+            "val_mi_lb_nats": 4.421908617019653
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.2135359241116435,
+            "val_mi_lb_nats": 4.499122977256775
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.25900819224696,
+            "val_mi_lb_nats": 4.537180304527283
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.290849470323132,
+            "val_mi_lb_nats": 4.584110498428345
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.334690647740518,
+            "val_mi_lb_nats": 4.653287172317505
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.377036125429215,
+            "val_mi_lb_nats": 4.699979901313782
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.404264726946431,
+            "val_mi_lb_nats": 4.743120789527893
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.763594341278076,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.872413932968609
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151459_TH0.00\\grid_spacing_59mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151459_TH0.00\\mine_result.json"
+  },
+  {
+    "grid_spacing_mm": 60.0,
+    "dataset_dir": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151601_TH0.00",
+    "device": "cuda",
+    "num_samples": 5000,
+    "preprocess_info": {
+      "offset": 1.0001069910132711e-06
+    },
+    "runs": [
+      {
+        "seed": 42,
+        "best_val_mi_lb_nats": 4.741849064826965,
+        "full_dataset_mi_lb_nats": 4.762099814414978,
+        "full_dataset_mi_lb_bits": 6.870257786474742,
+        "epochs": 12,
+        "history": [
+          {
+            "epoch": 1,
+            "train_mi_lb_nats": 0.9137178544075258,
+            "val_mi_lb_nats": 0.6345028877258301
+          },
+          {
+            "epoch": 2,
+            "train_mi_lb_nats": 2.3730234715246383,
+            "val_mi_lb_nats": 2.875620722770691
+          },
+          {
+            "epoch": 3,
+            "train_mi_lb_nats": 3.390233216747161,
+            "val_mi_lb_nats": 3.6885364055633545
+          },
+          {
+            "epoch": 4,
+            "train_mi_lb_nats": 3.8594778660804994,
+            "val_mi_lb_nats": 4.168760180473328
+          },
+          {
+            "epoch": 5,
+            "train_mi_lb_nats": 4.064230803520449,
+            "val_mi_lb_nats": 4.3081886768341064
+          },
+          {
+            "epoch": 6,
+            "train_mi_lb_nats": 4.154110477816674,
+            "val_mi_lb_nats": 4.421469330787659
+          },
+          {
+            "epoch": 7,
+            "train_mi_lb_nats": 4.2132376393964215,
+            "val_mi_lb_nats": 4.498467922210693
+          },
+          {
+            "epoch": 8,
+            "train_mi_lb_nats": 4.258367938380087,
+            "val_mi_lb_nats": 4.536476016044617
+          },
+          {
+            "epoch": 9,
+            "train_mi_lb_nats": 4.2899751509389565,
+            "val_mi_lb_nats": 4.583312749862671
+          },
+          {
+            "epoch": 10,
+            "train_mi_lb_nats": 4.333700656890869,
+            "val_mi_lb_nats": 4.652271270751953
+          },
+          {
+            "epoch": 11,
+            "train_mi_lb_nats": 4.376221364544284,
+            "val_mi_lb_nats": 4.699223279953003
+          },
+          {
+            "epoch": 12,
+            "train_mi_lb_nats": 4.403661204922583,
+            "val_mi_lb_nats": 4.741849064826965
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "mean_mi_lb_nats": 4.762099814414978,
+      "std_mi_lb_nats": 0.0,
+      "mean_mi_lb_bits": 6.870257786474742
+    },
+    "grid_spacing_txt": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151601_TH0.00\\grid_spacing_60mm.txt",
+    "mine_result_json": "F:\\\\OneDrive\\\\foam_imaging_project\\\\my_analytical_model\\\\ana_sims_results\\ana_sims_results260417_151601_TH0.00\\mine_result.json"
+  }
+]
